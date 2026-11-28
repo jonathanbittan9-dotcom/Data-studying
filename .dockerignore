@@ -15,7 +15,8 @@ __pycache__/
 *.py[cod]
 
 # not part of the bot image
-archive/
+docker-studying/
+DB-studying/
 db/
 *.md
 docker-learning.txt

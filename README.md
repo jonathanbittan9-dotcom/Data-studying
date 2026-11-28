@@ -12,7 +12,8 @@ bot/                 the bot package (python -m bot)
 ├── logs_setup.py    colored logging
 └── cogs/            one file per feature (slash commands)
 db/init/             SQL run automatically on a fresh database
-archive/             old exercises, not used by the bot
+docker-studying/     old Docker exercises, not used by the bot
+DB-studying/         database exercises, not used by the bot
 compose.yml          bot + db for local development
 Dockerfile           the bot image
 ```
