@@ -1,6 +1,6 @@
 import sys
 import os
-from lab.logs_setup import log
+from bot.logs_setup import log
 import time
 import signal
 import psycopg

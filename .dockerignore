@@ -1,10 +1,23 @@
-.git
-__pycache__/
-*.pyc
-.venv/
+# secrets
 .env
+.env.*
+
+# git, CI, editor and tool folders
+.git
+.github
+.claude
+.venv/
+.vscode/
+.idea/
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# not part of the bot image
+archive/
+db/
 *.md
 docker-learning.txt
-bot.py
-main.py
+compose.yml
 .dockerignore

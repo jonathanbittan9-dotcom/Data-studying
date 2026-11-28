@@ -6,6 +6,6 @@ def create_pool():
     return AsyncConnectionPool(
         os.environ["DATABASE_URL"] ,
         min_size=1 ,
-        ma_size=5 ,
+        max_size=5 ,
         open=False ,
     )
