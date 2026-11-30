@@ -1,3 +1,7 @@
+DROP TABLE IF EXISTS warnings;
+DROP TABLE IF EXISTS discord_agent;
+DROP TABLE IF EXISTS discord_bot;
+
 CREATE TABLE discord_bot (
     discord_id  BIGINT PRIMARY KEY,
     coins       BIGINT NOT NULL DEFAULT 0 CHECK (coins >= 0),
@@ -6,14 +10,14 @@ CREATE TABLE discord_bot (
 );
 
 CREATE TABLE warnings (
-    discord_id       BIGINT NOT NULL,
-    guild            BIGINT NOT NULL,
+    discord_id       BIGINT NOT NULL REFERENCES discord_bot (discord_id),
+    guild           BIGINT NOT NULL,
     reason           TEXT NOT NULL,
     warnings_number  BIGSERIAL PRIMARY KEY
 );
 
 CREATE TABLE discord_agent(
-    discord_id BIGINT NOT NULL ,
+    discord_id BIGINT NOT NULL REFERENCES discord_bot(discord_id) ,
     authorize_code TEXT ,
     web_username TEXT ,
     coins BIGINT NOT NULL DEFAULT 0 ,
